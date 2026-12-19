@@ -507,7 +507,7 @@ private lemma modeSign_mul_abs (r : ℝ) (hr : r ≠ 0) :
   · rw [if_neg h, abs_of_neg (lt_of_le_of_ne (not_lt.mp h) hr)]
     ring
 
-theorem wishpool_target_proof : wishpool_target_prop := by
+theorem wishpool_solution : wishpool_target_prop := by
   intro k a b c hk hab hca hcb
   dsimp only
   have hH_eq : ∀ z : Fin 4 → ℝ,
